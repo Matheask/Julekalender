@@ -1,0 +1,8 @@
+24 små julegleder – desember 2026
+1. Pakk ut ZIP-filen. Opprett et gratis offentlig repository på github.com, for eksempel julekalender. Last opp alle filene i mappen til roten av repositoryet (Add file > Upload files > Commit changes).
+2. Settings > Pages > Build and deployment > Deploy from a branch > main > / (root) > Save. Vent til GitHub viser publisert adresse. Del denne adressen med foreldrene.
+3. Åpne samme adresse med /rediger.html på slutten for å redigere. Velg luke, endre feltene og last ned innhold.json. På GitHub: Add file > Upload files, last opp den nye innhold.json med samme navn, og commit. Vent på publisering. Last inn redigeringssiden på nytt før neste redigering. Endringer er ikke publisert før commit.
+4. Bilder: last opp bildefilen til samme repository og skriv filnavnet i bildefeltet. Videoer: lim inn HTTPS-lenke. Offentlig repository betyr at innhold og bilder er offentlig tilgjengelige. Ikke bruk private bilder uten samtykke.
+5. Utkast: luke 10, 13 og 21–24 må ferdigstilles. Fjern utkast-haken når innholdet er klart. Luke 6, 12 og 18 trenger eventuelt mer detalj/video. Luke 1, 3 og 8 kan også få videolenker.
+6. Lokal test: kjør python -m http.server 8000 i mappen og åpne http://localhost:8000. Direkte åpning av index.html fra filsystemet kan blokkere innholdsfilen.
+7. Datolås bruker enhetens klokke og Europe/Oslo. Kildekode og JSON er offentlige; dette er ikke en sikker sperre mot bevisst snoking. Fremdrift lagres per nettleser/enhet og kan forsvinne hvis nettleserdata slettes. Redigeringssiden har ingen autentisering, men kun personer med skrivetilgang på GitHub kan publisere. Timeren har ingen lydalarm og stopper når luken lukkes.

@@ -1,0 +1,246 @@
+{
+  "title": "24 små julegleder",
+  "welcome": "Kjære mamma og pappa ❤️\nI år får dere en litt annerledes julekalender av meg. Hver morgen frem til julaften venter en liten aktivitet som dere kan gjøre sammen eller hver for dere.\nLitt bevegelse, litt refleksjon, litt latter og forhåpentligvis noen fine øyeblikk sammen.\nGod førjulstid! Stor klem fra meg",
+  "days": [
+    {
+      "title": "De tibetanske ritualene",
+      "greeting": "God 1. desember! Vi starter med litt bevegelse.",
+      "description": "Gjennomfør syv minutter med de tibetanske ritualene.",
+      "minutes": 7,
+      "success": "Da er vi i gang!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "50 knebøy",
+      "greeting": "Litt ekstra kjærlighet til beina i dag!",
+      "description": "5 runder med 10 knebøy. Ta små pauser og tilpass dybden.",
+      "minutes": 8,
+      "success": "50 knebøy rikere!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Dans inn julen",
+      "greeting": "I dag skal julestemningen opp!",
+      "description": "Sett på All I Want for Christmas Is You med KORK og dans til hele sangen.",
+      "minutes": 0,
+      "success": "Håper det ble litt latter også!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "En rolig kaffestund",
+      "greeting": "I dag er det lov å ta det helt med ro.",
+      "description": "Lag en kopp kaffe og les en bok i ti minutter.",
+      "minutes": 10,
+      "success": "En liten pause vel brukt.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Frisk luft og julemusikk",
+      "greeting": "Ut en liten tur!",
+      "description": "Gå en ti minutters luftetur med julemusikk.",
+      "minutes": 10,
+      "success": "Deilig med frisk luft!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "En liten yogastund",
+      "greeting": "Gi kroppen litt oppmerksomhet.",
+      "description": "Følg en yogavideo i eget tempo.",
+      "minutes": 10,
+      "success": "Godt jobbet!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Tid til ettertanke",
+      "greeting": "I dag skal dere tenke litt på alt det fine.",
+      "description": "Sett en nedtelling på ti minutter. Skriv med penn og papir: 1. Hva er jeg takknemlig for i dag?\n2. Hva er jeg stolt av å ha oppnådd i år?",
+      "minutes": 10,
+      "success": "Ta vare på det dere har skrevet.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "De tibetanske ritualene",
+      "greeting": "Klar for en liten reprise?",
+      "description": "Gjennomfør syv minutter med de tibetanske ritualene.",
+      "minutes": 7,
+      "success": "En fin start på dagen!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Rydding før morgenkaffen",
+      "greeting": "Litt julemusikk gjør det meste hyggeligere.",
+      "description": "Sett på julemusikk og rydd i ti minutter før morgenkaffen.",
+      "minutes": 10,
+      "success": "Nå smaker kaffen ekstra godt.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Battle flight",
+      "greeting": "I dag skal hodet få jobbe litt.",
+      "description": "",
+      "minutes": 10,
+      "success": "",
+      "video": "",
+      "image": "",
+      "draft": true
+    },
+    {
+      "title": "40 pushups",
+      "greeting": "I dag er det overkroppens tur!",
+      "description": "4 runder med 10 pushups. Velg gulv, benk eller vegg. Ta pauser mellom rundene.",
+      "minutes": 8,
+      "success": "Sterkt jobbet!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Mobilitet sammen",
+      "greeting": "Litt bevegelse er ekstra hyggelig når man er to.",
+      "description": "Bruk ti minutter på mobilitet sammen.",
+      "minutes": 10,
+      "success": "Godt jobbet!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Refleksjon",
+      "greeting": "God luciadag!",
+      "description": "",
+      "minutes": 10,
+      "success": "",
+      "video": "",
+      "image": "",
+      "draft": true
+    },
+    {
+      "title": "Fem minutter hver",
+      "greeting": "Skjem bort hverandre litt i dag.",
+      "description": "Gi hverandre fem minutter massasje. Dere velger selv nakke, skuldre eller rygg.",
+      "minutes": 10,
+      "success": "Håper begge fikk senket skuldrene.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "En lettere innboks",
+      "greeting": "Litt digital julerengjøring.",
+      "description": "Rydd i e-postinnboksen i ti minutter.",
+      "minutes": 10,
+      "success": "Litt mindre digitalt rot!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Digital opprydding",
+      "greeting": "Litt bedre plass på mobilen.",
+      "description": "Bruk seks minutter på å slette apper dere ikke bruker.",
+      "minutes": 6,
+      "success": "Så enkelt kan det gjøres.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Morgendans for to",
+      "greeting": "Frokosten kan vente litt.",
+      "description": "Sett på en sang dere begge liker og dans sammen i stuen før frokost.",
+      "minutes": 0,
+      "success": "En hyggelig start på dagen!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Tibetansk morgenritual",
+      "greeting": "En liten bevegelsespause før juleinnspurten.",
+      "description": "Følg en ti minutter lang YouTube-video med tibetanske ritualer.",
+      "minutes": 10,
+      "success": "Bra jobbet!",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Fem ønsker for 2027",
+      "greeting": "Snart venter et helt nytt år.",
+      "description": "Skriv ned fem ønsker hver for 2027.",
+      "minutes": 10,
+      "success": "Ta vare på ønskene.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "Ta initiativ",
+      "greeting": "Julen er en fin anledning til å ta kontakt.",
+      "description": "Ta initiativ til å finne på noe med noen dere ikke har snakket med eller sett på en stund. Send en melding eller ring.",
+      "minutes": 10,
+      "success": "Kanskje starten på noe hyggelig?",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+    {
+      "title": "",
+      "greeting": "",
+      "description": "",
+      "minutes": 10,
+      "success": "",
+      "video": "",
+      "image": "",
+      "draft": true
+    },
+    {
+      "title": "",
+      "greeting": "",
+      "description": "",
+      "minutes": 10,
+      "success": "",
+      "video": "",
+      "image": "",
+      "draft": true
+    },
+    {
+      "title": "",
+      "greeting": "",
+      "description": "",
+      "minutes": 10,
+      "success": "",
+      "video": "",
+      "image": "",
+      "draft": true
+    },
+    {
+      "title": "",
+      "greeting": "",
+      "description": "",
+      "minutes": 10,
+      "success": "",
+      "video": "",
+      "image": "",
+      "draft": true
+    }
+  ]
+}
