@@ -13,6 +13,16 @@
       "draft": false
     },
     {
+      "title": "Dans inn julen",
+      "greeting": "I dag skal julestemningen opp!",
+      "description": "Sett på All I Want for Christmas Is You med KORK på NRK Radio appen og dans hele sangen <3 ",
+      "minutes": 0,
+      "success": "Ha en koselig dag <3",
+      "video": "https://radio.nrk.no/podkast/kringkastingsorkestret_/sesong/jul-med-kork/l_ae3e0f71-2111-4ab8-be0f-7121118ab89f",
+      "image": "",
+      "draft": false
+    },
+     {
       "title": "50 knebøy",
       "greeting": "Litt ekstra kjærlighet til beina i dag!",
       "description": "6 runder med 10 knebøy. Ta små pauser og tilpass dybden.",
@@ -23,19 +33,9 @@
       "draft": false
     },
     {
-      "title": "Dans inn julen",
-      "greeting": "I dag skal julestemningen opp!",
-      "description": "Sett på All I Want for Christmas Is You med KORK på NRK Radio appen og dans hele sangen <3 ",
-      "minutes": 0,
-      "success": "Ha en koselig dag <3",
-      "video": "https://radio.nrk.no/podkast/kringkastingsorkestret_/sesong/jul-med-kork/l_ae3e0f71-2111-4ab8-be0f-7121118ab89f",
-      "image": "",
-      "draft": false
-    },
-    {
       "title": "En rolig kaffestund",
       "greeting": "I dag er det lov å ta det helt med ro.",
-      "description": "Lag en kopp kaffe og les en bok/papiravis i ti minutter. Ingen juksing, timer er satt på.",
+      "description": "Lag en kopp kaffe og les en bok/papiravis i ti minutter. Ingen juksing, sett på timer på 10 minutter.",
       "minutes": 10,
       "success": "En liten pause vel brukt.",
       "video": "",
@@ -45,7 +45,7 @@
     {
       "title": "Frisk luft og julemusikk",
       "greeting": "Ut en liten tur!",
-      "description": "Gå en ti minutters luftetur nå før frokost! Ta med kaffe på termos og hiv på noe klær.",
+      "description": "Gå en ti minutters luftetur nå first thing! Hiv på noe klær, ta med kaffe på termoskopp og ta julemusikk på øret hvis du går alene.",
       "minutes": 10,
       "success": "Deilig med frisk luft!",
       "video": "",
