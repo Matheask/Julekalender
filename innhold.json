@@ -83,16 +83,6 @@
       "draft": false
     },
     {
-      "title": "Rydding før morgenkaffen",
-      "greeting": "Litt julemusikk gjør det meste hyggeligere.",
-      "description": "Sett på julemusikk og rydd i 8 minutter i noe som ellers ikke prioriteres før morgenkaffen. Skuffene i pulten? Solbrilleskuffen? Redskapsskuffen på kjøkkenet?",
-      "minutes": 8,
-      "success": "Nå smaker kaffen ekstra godt.",
-      "video": "",
-      "image": "",
-      "draft": false
-    },
-    {
       "title": "Survivorship flight",
       "greeting": "I dag skal hodet få jobbe litt.",
       "description": "Løs denne oppgaven:  Under andre verdenskrig kom allierte bombefly tilbake fra tokt over Europa med kulehull fordelt slik som på tegningen – hvor bør militæret legge til ekstra pansring? 5 minutter tenkestid.",
@@ -138,6 +128,16 @@
       "description": "Gi hverandre fem minutter massasje",
       "minutes": 10,
       "success": "Håper begge fikk senket skuldrene.",
+      "video": "",
+      "image": "",
+      "draft": false
+    },
+     {
+      "title": "Rydding før morgenkaffen",
+      "greeting": "Litt julemusikk gjør det meste hyggeligere.",
+      "description": "Sett på julemusikk og rydd i 8 minutter i noe som ellers ikke prioriteres før morgenkaffen. Skuffene i pulten? Solbrilleskuffen? Redskapsskuffen på kjøkkenet?",
+      "minutes": 8,
+      "success": "Nå smaker kaffen ekstra godt.",
       "video": "",
       "image": "",
       "draft": false
